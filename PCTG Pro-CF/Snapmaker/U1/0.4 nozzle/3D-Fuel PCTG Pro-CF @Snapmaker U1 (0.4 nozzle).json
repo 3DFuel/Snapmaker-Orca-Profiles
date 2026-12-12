@@ -251,10 +251,10 @@
         "250"
     ],
     "overhang_fan_speed": [
-        "90"
+        "60"
     ],
     "overhang_fan_threshold": [
-        "10%"
+        "25%"
     ],
     "pellet_flow_coefficient": [
         "0.4157"
